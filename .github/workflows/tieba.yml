@@ -2,7 +2,7 @@
   run: |
     date -u "+UTC:   %F %T"
     date    "+Local: %F %T"
-    
+
 name: Daily Tieba Sign-In
 
 on:
