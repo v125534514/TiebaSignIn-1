@@ -1,4 +1,4 @@
-- name: 核对时区
+name: 核对时区
   run: |
     date -u "+UTC:   %F %T"
     date    "+Local: %F %T"
