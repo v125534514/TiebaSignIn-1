@@ -10,6 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: 核对时区
+        run: |
+          date -u "+UTC:  %F %T"
+          TZ=Asia/Shanghai date "+Local: %F %T"
+    
       - name: Checkout code
         uses: actions/checkout@v6
 
